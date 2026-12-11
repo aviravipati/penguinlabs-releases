@@ -1,8 +1,8 @@
-# Penguin Labs releases
+# AI browser for Mac that automates web chores
 
-Early-access builds of **Dimple**, a Mac browser with an AI assistant that can do recurring chores for you.
+**Dimple** is a Mac browser with an AI assistant. It can watch a page for changes, track a price, check your inbox for emails waiting on you, fill in a form, or repeat a chore on a schedule, and it asks before anything that matters.
 
-This repository holds downloads only. It is shared with a small group of early testers.
+This repository holds the early-access downloads. It is shared with a small group of testers, and the app is built by Penguin Labs.
 
 ## Get it
 
